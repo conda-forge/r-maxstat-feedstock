@@ -3,7 +3,7 @@
 
 package:
   name: r-maxstat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e458c2bb03e3eca09b3b957920e0faba1a50a0d43f6d835a5912f0381fc28b0b
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
